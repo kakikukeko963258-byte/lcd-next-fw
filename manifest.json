@@ -1,7 +1,7 @@
 {
- "version": "6.4.46-stage3",
- "url": "https://raw.githubusercontent.com/kakikukeko963258-byte/lcd-next-fw/main/lcd-update-6.4.46.b64",
+ "version": "6.4.47-stage3",
+ "url": "https://raw.githubusercontent.com/kakikukeko963258-byte/lcd-next-fw/main/lcd-update-6.4.47.b64",
  "encoding": "base64",
- "sha256": "56edf059248a24c3abb88f7eaa0282b3241bf90f130634b52a928cda6df4b9d2",
- "size": 2672080
+ "sha256": "50e82e4153d4774bee0b5476dd918a010344a2460f9b6303cc14161098bc4630",
+ "size": 2672320
 }
