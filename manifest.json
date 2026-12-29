@@ -1,7 +1,7 @@
 {
- "version": "6.4.58-stream",
+ "version": "6.4.59-stream",
  "url": "https://raw.githubusercontent.com/kakikukeko963258-byte/lcd-next-fw/main/firmware.b64",
  "encoding": "base64",
- "sha256": "09337bbd2a09c25471014183e5822595a694a19e56c9b56add5ca7ebfb4e0744",
- "size": 1621280
+ "sha256": "c740ff2a431be25c42b234cda1b054e24de093e67630f8d00e01f197a16686b2",
+ "size": 1622288
 }
